@@ -1,6 +1,6 @@
 ## Maintenance
-* [ ] [The Snapcraft Forum](https://forum.snapcraft.io)
-* [ ] [Reddit r/ubuntu subreddit](https://www.reddit.com/r/Ubuntu)
+* [x] [The Snapcraft Forum](https://forum.snapcraft.io/t/call-for-testing-the-unofficial-ccache-snap/10862)
+* [x] [Reddit r/ubuntu subreddit](https://www.reddit.com/r/Ubuntu/comments/bbns4g/call_for_testing_the_unofficial_ccache_snap/)
 
 ## Call for testing: The unofficial ccache snap
 I would like to announce a call of testing for the ccache snap.  ccache is a fast C/C++ compiler cache.
